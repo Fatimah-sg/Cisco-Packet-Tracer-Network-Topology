@@ -28,6 +28,8 @@ The topology includes Sales and Marketing networks, IPv4 subnetting, IPv6 addres
 
 ## Contact
 Created by Fatimah Sajjadali — feel free to reach out!
+Email: fatimahsajjadali@gmail.com  
+LinkedIn: https://www.linkedin.com/in/fatimahsajjadali/
 
 ## License
 This project is licensed under the MIT License.
